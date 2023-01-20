@@ -30,4 +30,16 @@
 |22 |notification-service-vendor-latency-high-priority | |Warning |More than 5000 for 20% of last 10 mins |10 mins | |Zenduty,Slack,Jira|
 |23 |notification-service-logs-missing |Logs are missing for notification service in coralogix |Warning |Less than 1 for 10 mins |10 mins | | Zenduty,Slack|
 
+### 2. Communication Service
 
+|Sl No   |Name   |Description   |Severity   |Conditions   |Frequency   |Email   |Weebhook |
+|---|---|---|---|---|---|---|---|
+|1 |communication-service-callback-service-no-callback |No callback received  |Warning |Less than 1 for 50% of last 2 hours |2 hour | |Zenduty,Slack |
+|2 |communication-service-failure-callback-count |Non Success Callback Count has crossed the threshold(100) |Warning |More than 100 for 10% of last 10 mins |10 mins | |Zenduty,Slack |
+|3 |communication-service-ingest-service-request-missing-from-upstream |No request received to ingest service from upstream from more than 5 minutes OR,Logs might be missing for ingest service |Warning |Less than 1 for 20% of last 20 minutes |20 min | |Zenduty,Slack |
+|4 |communication-service-request-took-up-after |Request Took Up After {>180sec} for >20% in last 10 min |Warning |More than 180 for 20% of last 10 mins |10 min| |Zenduty,Slack |
+|5 |communication-service-notification-service-requst-missing |No request received from kafka to notification service OR,Logs are missing for notification service lambda |Warning |Less than 1 for 100% of last 10 min |10 min | |Zenduty,Slack |
+|6 |communication-service-worker-service-vendor-latency |Time taken by the vendor to respond is high |Critical |More than 5 for 50% of last 10 mins |1 mins | |Zenduty,Slack |
+|7 |communication-service-ingest-service-hydra-latency |Time taken by hydra auth to respond in high |Warning |More than 1 for 20% of last 10 mins |10 mins | |Zenduty,Slack| 
+|8 |communication-service-notification-service-latency |Time to respond by notification service lambda |Warning |More than 10 for 10% of last 10 min |10 min | |Zenduty,Slack |
+|9 |communication-service-ingest-service-latency |Time taken by ingest service to  respond to upstream is high |Warning |More than 10 for 20% of last 10 mins |10 mins | |Zenduty,Slack|
