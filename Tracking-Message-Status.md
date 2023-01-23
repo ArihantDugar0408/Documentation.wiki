@@ -8,6 +8,7 @@ The logs of the system are being emitted into coralogix.The purpose of the API i
 from the logs and give it to the user. The API uses ELastiSearch API to querry into the coralogix index. All the necessary information is then mapped from the coralogix index to the POJO object of the models created, hence making it easy to access all the required fields from their corresponding getters and setters.
 Sample Curl:
 
+```bash
 curl --location --request POST 'https://h-stage-apigateway.byjus.onl/notification-service/api/v1/search-notification-status' \
 --header 'Content-Type: application/json' \
 --data-raw '{
@@ -20,7 +21,7 @@ curl --location --request POST 'https://h-stage-apigateway.byjus.onl/notificatio
     "startDate":"2023-01-02T09:38:42.000",
     "endDate":"2023-01-02T010:38:42.000"
 }'
-
+```
 ### 2. Querries used: 
 The query used is MatchPhraseQuerry, which matches the phrase present in a text. For example,if a `log.message` contains, `"Gupshup: SMS status for 1212232333 success (null)"`, the if apply MatchPhraseQuerry with the field as `log.message` and value as `"SMS status for"` and we get the all the logs of given index containing this value as a phrase in the given field.
 In addition to this query, we are also using `minimumShouldMatch`, which sets the threshold as how many queries should match if we want that document(log).
