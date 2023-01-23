@@ -22,8 +22,9 @@ curl --location --request POST 'https://h-stage-apigateway.byjus.onl/notificatio
 }'
 
 ### 2. Querries used: 
-The query used is MatchPhraseQuerry, which matches the phrase present in a text. For example,if a `log.message` contains, "Gupshup: SMS status for 1212232333 success (null)", the if apply MatchPhraseQuerry with the field as `log.message` and value as "SMS status for" and we get the all the logs of given index containing this value as a phrase in the given field.
-In addition to this query, we are also using `minimumShouldMatch`, which sets the threshold as how many queries should match if we want that document(log)
+The query used is MatchPhraseQuerry, which matches the phrase present in a text. For example,if a `log.message` contains, `"Gupshup: SMS status for 1212232333 success (null)"`, the if apply MatchPhraseQuerry with the field as `log.message` and value as `"SMS status for"` and we get the all the logs of given index containing this value as a phrase in the given field.
+In addition to this query, we are also using `minimumShouldMatch`, which sets the threshold as how many queries should match if we want that document(log).
+Similarly, we use message phrase from callback and attempt logs to get those documents.
 
 ## UI field details for tracking Notification Request
 
