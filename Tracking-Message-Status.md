@@ -43,5 +43,34 @@ Similarly, we use message phrase from callback and attempt logs to get those doc
 |8   |Start date   |Start date and time from which the request needs to be tracked   |02/01/2023,04:34:12PM  |
 |9   |End date   |End date and time from which the request needs to be tracked (Should be greater than start date   |03/01/2023,04:34:12PM  |
 
+## Example:
+
+
+Step 1 : Go to the Notification Status Option on the Navbar and fill in all the fields with the appropriate values and click on search.
+
+
 
 <img width="1578" alt="image" src="https://user-images.githubusercontent.com/114744434/222341144-03bdf58c-ce59-432c-bcb6-0050a93c3e13.png">
+
+
+
+Step 2: On clicking submit , you will see a list of traceIds, where each traceId is associated with a particular `POST request`. Each such traceId will be containing 4 major columns :
+
+1. Error: Error assosiated with that request.
+2. Attempts: Detailed info about Attempts made by notification-service with service providers.
+3. Response: Response received after submitting the request to that particular service Provider.
+4. Callback: The final status of the message, whether it has been delivered to the end user successfully or not.
+
+
+
+<img width="1578" alt="image" src="https://user-images.githubusercontent.com/114744434/222342056-2496b538-8708-4214-9be7-68f1841bcf91.png">
+
+
+
+
+Step 4: In order to check log-level details such as timeStamp or in order to copy the traceIDs, click on log Fields.
+
+
+
+<img width="1297" alt="image" src="https://user-images.githubusercontent.com/114744434/222343326-5342fca9-d0e3-4f53-b840-49bfd570db3c.png">
+
