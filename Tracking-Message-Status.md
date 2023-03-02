@@ -42,3 +42,6 @@ Similarly, we use message phrase from callback and attempt logs to get those doc
 |7   |Environment   |Environment on which user wants to search his request, can be production or staging   |staging   |
 |8   |Start date   |Start date and time from which the request needs to be tracked   |02/01/2023,04:34:12PM  |
 |9   |End date   |End date and time from which the request needs to be tracked (Should be greater than start date   |03/01/2023,04:34:12PM  |
+
+
+<img width="1578" alt="image" src="https://user-images.githubusercontent.com/114744434/222341144-03bdf58c-ce59-432c-bcb6-0050a93c3e13.png">
